@@ -1,6 +1,6 @@
 ---
 name: music-listen
-description: Use after reading the score, to check what the score cannot show - timbre, mix, masking, loudness, clipping, real onset timing - and to screen out obvious failures with an audio-analysis tool before a person hears anything.
+description: Use after reading the score, to check what the score cannot show - timbre, mix, masking, loudness, clipping, real onset timing - and to screen out obvious failures with an audio-analysis tool before the audience hears anything. 譜を読んだ後、譜に無い物（音色、混ざり、大きさ、鳴った時刻）を機械の耳で測り、明らかな失敗を落とす。
 ---
 
 # 耳で測る: 譜に無い物だけ
@@ -19,16 +19,16 @@ description: Use after reading the score, to check what the score cannot show - 
 
 ## 道具
 
-- 音声分析の道具。メーター（LUFS、頂点、ノイズ床）は数、時間軸は何がいつ、説明は読み、前後比較は A/B。
-- 自前の物差し（打ちの突き出し、帯の埋まり、層ごとの読み）を足してよい。
+- 音の解析の道具（数を出す物、何がいつ鳴るかを出す物、音の読みを言葉で返す物、前後を比べる物）。プロジェクトに道具の置き場の記述があれば、それを引く。
+- 打ちの突き出し、帯の埋まり、層ごとの読みを測る自前の物差しがあれば、それも使う。
 
 ## 使い方
 
-- 機械は、明らかな失敗を落とすふるい。良し悪しは決めない。上手と下手も分けない（同じ曲の上手と下手の演奏で、読みの z がほぼ同じだった）。
+- 機械は、明らかな失敗を落とすふるい。良し悪しは決めない。上手と下手も分けない（演奏の調べで、同じ曲の上手と下手の機械の読みがほぼ同じだった）。
 - 全体で読む。良い窓だけを選んで報告しない。
 - 前と後は、同じ条件、同じ大きさで。
 - 数を狙って直さない。数は壊れていないかを見る物。
-- 描画のキャッシュは切って、直したばかりの音で測る。
+- 音を鳴らす経路に控え（キャッシュ）があるなら、頁やアプリへ出す音は控えを切って鳴らす（古い音が出ないように）。
 
 ## 出す物
 

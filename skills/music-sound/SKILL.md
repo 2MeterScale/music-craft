@@ -1,13 +1,13 @@
 ---
 name: music-sound
-description: Use when designing or choosing the sound of a part (lead, bass, drums, pads, keys, effects) on a synthesizer, when a song reads as chiptune, game BGM, cheap or MIDI-like, or when a part is about to imitate a real instrument (trumpet, sax, piano, ride) with a synth patch.
+description: Use when designing or choosing the sound of a part (lead, bass, drums, pads, keys, effects) on a synthesizer, when a song reads as chiptune, game BGM, cheap or MIDI-like, or when a part is about to imitate a real instrument (trumpet, sax, piano, ride) with a synth patch. シンセで各パートの音色を作る、選ぶ時。楽器の真似で安っぽくなる時。
 ---
 
 # 音色: シンセにはシンセの音の作り方がある
 
 （曲の仕事でまだ `music` を開いていなければ、先に開く。）
 
-本物に近づけるのではなく、シンセにはシンセの音の作り方がある。楽器をシンセで真似ると、昔の MIDI のような安っぽさになる。
+ある依頼主は言った。本物に近づけるのではなく、シンセにはシンセの音の作り方がある、と。楽器をシンセで真似ると、昔の MIDI のような安っぽさになる。
 
 ## 作る順
 
@@ -29,6 +29,6 @@ description: Use when designing or choosing the sound of a part (lead, bass, dru
 ## 守る事
 
 - 足りない音の形は、録音で補わず、シンセの module（発振、フィルタ、揺れ、雑音の部品）を足して作る。足したら試験を通す。
-- パッチと母線（バス）は一か所にまとめ、前の物を先に探して使う。
+- パッチと母線（バス）は一か所にまとめ、前の物を先に探して使う。置き場と試験の決まりは、プロジェクトの音楽の記述に従う。
 
 次は music-perform か music-read。

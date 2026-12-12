@@ -1,13 +1,20 @@
 # music-craft
 
-Ten Claude Code skills for writing music with code: scores written as data, played by your own synthesizer, checked by reading the score first and by an audio-analysis tool second. The method is built around one idea: start from what you want to feel, not from reference songs or stock devices.
+Ten agent skills (SKILL.md format) for writing music with code: scores written as data, played by your own synthesizer, checked by reading the score first and by an audio-analysis tool second. The method is built around one idea: start from what you want to feel, not from reference songs or stock devices.
 
 ## Install
 
-Copy the skill folders into your skills directory.
+Each skill is a folder with a `SKILL.md` (Agent Skills format: `name` and `description` only). Copy or symlink the folders into the skills directory of your harness. Keep the real files in one place and link to them.
 
-- Personal: `cp -R skills/* ~/.claude/skills/`
-- Per project: `cp -R skills/* <project>/.claude/skills/`
+| Harness | Project | User |
+|---|---|---|
+| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+| Codex CLI | `.agents/skills/` | `~/.agents/skills/` |
+| Gemini CLI | `.gemini/skills/` or `.agents/skills/` | `~/.gemini/skills/` or `~/.agents/skills/` |
+| OpenCode, Goose | `.agents/skills/` (also `.claude/skills/`) | `~/.agents/skills/` |
+| VS Code / Copilot | `.github/skills/` | `~/.copilot/skills/` |
+
+Example: `ln -s "$PWD"/skills/* ~/.claude/skills/`. If your harness has no skills, add one line to its always-on file (AGENTS.md or equivalent): "for music work, read `skills/music/SKILL.md` first". Tool-by-tool differences: `skills/music/references/harnesses.md`.
 
 Start with `music`; it points to the others. The skills refer to each other by name, so install all of them together.
 
@@ -45,7 +52,7 @@ MIT, see `LICENSE`.
 
 ## 日本語
 
-コードで譜を書き、自分のシンセで鳴らして曲を作るための Claude Code 用スキル十本です。軸は一つ、「手本や部品からではなく、自分が何を感じたいかから始める」。
+コードで譜を書き、自分のシンセで鳴らして曲を作るための スキル十本です。軸は一つ、「手本や部品からではなく、自分が何を感じたいかから始める」。
 
 導入: `skills/` の中身を `~/.claude/skills/` かプロジェクトの `.claude/skills/` にコピーします。スキル同士は名前で呼び合うので、全部一緒に入れてください。入口は `music` です。
 

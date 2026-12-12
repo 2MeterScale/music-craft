@@ -1,6 +1,6 @@
 ---
 name: music-perform
-description: Use when notes are rendered too stiffly or too sloppily, when someone says the playing is bad (stiff, "doesn't swing"), or when switching a part's sound source (synth or sampled) and the timing feels off.
+description: Use when notes are rendered too stiffly or too sloppily, when the audience says the playing is bad or does not swing ("bad playing", "doesn't swing"; 「演奏がヘタクソ」「スウィングしきれていない」), or when switching a part's sound source (synth or sampled) and the timing feels off. 弾き方: 譜を格子のまま鳴らして硬い時、乱して下手な時。
 ---
 
 # 弾き方: 楽器ではなく、弾く人を真似る
@@ -9,7 +9,9 @@ description: Use when notes are rendered too stiffly or too sloppily, when someo
 
 譜を格子のまま鳴らすと硬い。でたらめに揺らすと下手。上手い弾き手は、聴いて、先回りして、息をする。
 
-## 層（演奏の層として、鳴らす側に持つ）
+## 層（演奏の仕組みが持つ物）
+
+プロジェクトに演奏の層を持つ道具があれば、それを使う。無ければ、下の層ごとに譜の外の値として持つ。
 
 - dyn: 句の強弱。山へ向かって、句の終わりで抜く。
 - art: 奏法と長さ。短く切る、つなぐ、押す。
@@ -18,14 +20,14 @@ description: Use when notes are rendered too stiffly or too sloppily, when someo
 - hands: 太鼓の手。右と左、強い打ちと弱い打ちで音色も変わる。
 - sync: 鳴り始めの遅れを、弾き手が先回りして埋める。声ごとに一度測った遅れの表を使う。
 
-## 読み
+## 読み（演奏の調べ）
 
 - 下手は「乱れ」。拍の間のばらつき、揃いのずれ、強さの幅が大きい。
 - シンセは逆の「硬さ」。
 - 録音の楽器の音が下手に聞こえた主な訳は、楽器の頭の遅れ（サックスで 118 ms）を先回りしていない事。シンセは 10 ms 以内で鳴るので、この拙さは出ない。
-- 機械の耳は上手と下手を分けない。段を一つずつ足した八本の違いは、人の耳でも分かりにくい。細かい段を詰めるより、譜（打ちの間に何を置くか）の方が効く事が多い。
+- 機械の耳は上手と下手を分けない。聴き手も、段を一つずつ足した八本では違いが分からなかった。細かい段を詰めるより、譜（打ちの間に何を置くか）の方が効く事が多い。
 
 ## 確かめ
 
 - 前と後を同じ物差しで。譜の上のばらつき、揃い、強さの幅を、手本の上手な録音と並べる。
-- 耳の判定は人。弾き方の差は小さいので、一本にまとめて全部入りで聴かせる。
+- 耳の判定は聴き手。弾き方の差は小さいので、一本にまとめて全部入りで聴かせる。

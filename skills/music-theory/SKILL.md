@@ -1,11 +1,11 @@
 ---
 name: music-theory
-description: Use when a song or sound scene is being written or read and something feels off or needs a name - a chord or key change that sounds abrupt or dark out of nowhere, a note that appears for the first time, layers that all change on one beat, a return or drop that needs a warning, a melody that can't be hummed, a groove that is flat or too stiff, parts that mask each other, a sketch that sounds too experimental because nothing was established before it was broken, or when you want to say in words why a reference song works. A lookup dictionary of music theory (expectation, harmony, melody, rhythm, form, register, jazz, electronic, and the history of shared forms from modes to the drop) tied to a simple score format. Not a rulebook.
+description: Use when a song or sound scene is being written or read and something feels off or needs a name - a chord or key change that sounds abrupt or dark out of nowhere, a note that appears for the first time, layers that all change on one beat, a return or drop that needs a warning, a melody that can't be hummed, a groove that is flat or too stiff, parts that mask each other, a sketch that sounds too experimental because nothing was established before it was broken, or when you want to say in words why a reference song works. A lookup dictionary of music theory (expectation, harmony, melody, rhythm, form, register, jazz, electronic, and the history of shared forms from modes to the drop) tied to a simple score format (bar, eighth, length, MIDI note, velocity). Not a rulebook. 音楽理論の辞書: 譜を読んで引っかかった所に名前を付け、直す手を並べる時に引く。
 ---
 
 # 音楽理論の辞書（引く物。当てはめる物ではない）
 
-曲は、四角四面か、実験的すぎるかの両極端に寄りやすい。理論を規則として当てると四角四面に寄る。この辞書は、**譜を読んで引っかかった所に名前を付け、直す手を三つ以上並べるため**に引く。規則に合わせて書くためには引かない。
+ある依頼主の曲は「すげー四角四面か、すげー実験的か」の両極端だった。理論を規則として当てると四角四面に寄る。この辞書は、**譜を読んで引っかかった所に名前を付け、直す手を三つ以上並べるため**に引く。規則に合わせて書くためには引かない。
 
 ## 使い方（三手）
 1. 先に、自分の譜を並べて読む（小節、拍、音名、長さ。同じ拍に何が変わるか）。引っかかる所を一つ決める。
@@ -31,10 +31,14 @@ description: Use when a song or sound scene is being written or read and somethi
 | 聴き手に感情を投影させたい | expectation.md「余地」、harmony.md「開いた和音と宙づり」 |
 | ジャズの和音にしたい、コンピングの付け方 | jazz.md |
 | ループが退屈、つまみの回し方 | electronic.md「ループの中の変化」 |
-| 曲が実験的すぎる、素描に聞こえる、外しが効かない（外す相手が無い） | history.md「型の使い方」、各項の 1〜4 |
+| 曲が実験的すぎる、素描に聞こえる、外しが効かない（外す相手が無い） | history.md「型の使い方」各項の 1〜4 |
 | この型（終止、AABA、ブルース、ビルド）は何のために生まれ、聴き手は何を待つか | history.md の項（旋法から調性、終止、通奏低音、舞曲、文と楽節、ソナタ、変奏、ロマン派、印象派、ブルース、ジャズ、verse-chorus、ミニマル、サンプル、ビルドとドロップ） |
 | ジャンルの重ね（電子ジャズは何の型の重ねか） | history.md「型の使い方」四 |
-| 手本の曲が、なぜ効くかを言葉にしたい | expectation.md、form.md「呼応と展開」 |
+| 手本の曲が、なぜ効くかを言葉にしたい | expectation.md、form.md「呼応と展開」、その曲の調べの頁 |
+
+
+## ほかの調べ
+プロジェクトに、外し方、耳に残る旋律、速いスウィング、シンセを回す事、拍と伴奏の置き方、ジャンルの型などの調べの頁があれば、この辞書から張って読む（ここへ写さない）。
 
 ## この辞書の正直な範囲
 - 理論は、聴き手の予期が多くの人で似ている所を言葉にした物。聴き手が違えば外れる。**最後に決めるのは作り手の耳。**
