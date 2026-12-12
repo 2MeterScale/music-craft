@@ -6,6 +6,8 @@ Ten agent skills (SKILL.md format) for writing music with code: scores written a
 
 Each skill is a folder with a `SKILL.md` (Agent Skills format: `name` and `description` only). Copy or symlink the folders into the skills directory of your harness. Keep the real files in one place and link to them.
 
+Tested in Claude Code. The other tools in this table read the same format; their paths were checked against each tool's docs, not run.
+
 | Harness | Project | User |
 |---|---|---|
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
