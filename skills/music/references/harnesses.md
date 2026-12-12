@@ -19,7 +19,7 @@ Capabilities named in SKILL.md are written without tool names. Look up your harn
 | Ask the user a question | AskUserQuestion | plain message | plain message | plain message | plain message | plain message | plain message | plain message |
 | Keep a checklist | TodoWrite | plan tool | unverified | todo tool | unverified | unverified | unverified | unverified |
 
-Cells marked unverified in this template were not confirmed from primary sources on 2026-12-12; confirm before relying on them, and replace with the exact value or "not available".
+Cells marked unverified in this template were not confirmed from primary sources; confirm before relying on them, and replace with the exact value or "not available".
 
 ## Fallback when the harness has no skills
 1. Add to the always-on file (AGENTS.md or equivalent): "For <task>, read `<path>/SKILL.md` first."
