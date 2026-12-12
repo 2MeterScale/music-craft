@@ -1,6 +1,6 @@
 ---
 name: music-perform
-description: Use when notes are rendered too stiffly or too sloppily, when the audience says the playing is bad or does not swing ("bad playing", "doesn't swing"; 「演奏がヘタクソ」「スウィングしきれていない」), or when switching a part's sound source (synth or sampled) and the timing feels off. 弾き方: 譜を格子のまま鳴らして硬い時、乱して下手な時。
+description: "Use when notes are rendered too stiffly or too sloppily, when the audience says the playing is bad or does not swing (\"bad playing\", \"doesn't swing\"; 「演奏がヘタクソ」「スウィングしきれていない」), or when switching a part's sound source (synth or sampled) and the timing feels off. 弾き方: 譜を格子のまま鳴らして硬い時、乱して下手な時。"
 ---
 
 # 弾き方: 楽器ではなく、弾く人を真似る
